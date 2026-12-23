@@ -1,0 +1,4 @@
+# Add company job-board names here, one per line.
+#   plain name        -> "python job_finder.py discover" tries it on Ashby/Greenhouse/Lever/Workable
+#   ashby:name        -> adds that board directly (name = last part of the job-board URL, e.g. jobs.ashbyhq.com/NAME)
+#   greenhouse:name, lever:name, workable:name, smartrecruiters:name work the same way

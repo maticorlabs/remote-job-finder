@@ -1,0 +1,415 @@
+{
+  "since_hours": 60,
+  "workers": 40,
+  "stacks_enabled": [
+    "dotnet",
+    "genai"
+  ],
+  "eligibility_accept": [
+    "india",
+    "south-asia",
+    "apac",
+    "worldwide",
+    "remote-unspecified"
+  ],
+  "exclude_companies": [
+    "jobgether",
+    "weekday",
+    "weekdayworks",
+    "weekday-1",
+    "weekday ai",
+    "weekday partner network",
+    "g2i",
+    "mindrift",
+    "gramian",
+    "gramian consulting group",
+    "terac",
+    "humansignal",
+    "smart-working-solutions",
+    "smart working solutions",
+    "remotebase",
+    "pavago",
+    "volga-partners",
+    "volga partners",
+    "micro1",
+    "mercor",
+    "turing",
+    "invisible",
+    "invisibletechnologies"
+  ],
+  "exclude_title_regex": "\\b(sales|account (executive|manager|director|supervisor)|recruit(er|ers|ing)?|talent|marketing|customer (success|support|service|experience)|technical support|support (engineer|specialist|analyst)|finance|accountant|legal|counsel|hr|people (ops|operations)|designer|copywriter|writer|intern|internship|trainee|apprentice|go[- ]to[- ]market|business development|bdr|sdr|paralegal|nurse|physician|clinical|annotator|annotation|transcription|tutor|teacher|translator|specialist|coordinator|video|content|editor|artist|animator|customer engineer|sales engineer|solutions engineer|solution engineer|partner solutions|pre-?sales|technical account|engineering manager|manager of engineering|director|vice president|vp|head of|chief)\\b",
+  "workable_search": {
+    "enabled": true,
+    "locations": [
+      "India",
+      "Asia",
+      "Worldwide",
+      "Pakistan",
+      "Bangladesh",
+      "Sri Lanka",
+      "Nepal"
+    ]
+  },
+  "stacks": {
+    "python": {
+      "description": "Python / Django / FastAPI / Flask roles (title says Python, or generic backend title with Python repeated in the text)",
+      "title_any": [
+        "\\bpython\\b",
+        "\\bdjango\\b",
+        "\\bfastapi\\b",
+        "\\bflask\\b",
+        "\\bpydantic\\b"
+      ],
+      "title_generic_any": [
+        "backend",
+        "back-end",
+        "back end",
+        "software (engineer|developer)",
+        "full[- ]?stack",
+        "\\bsde\\b",
+        "\\bdeveloper\\b",
+        "\\bengineer\\b",
+        "architect",
+        "member of technical staff",
+        "platform",
+        "data engineer",
+        "\\bml\\b",
+        "machine learning",
+        "\\bai\\b"
+      ],
+      "desc_any": [
+        "\\bpython\\b",
+        "\\bdjango\\b",
+        "\\bfastapi\\b",
+        "\\bflask\\b"
+      ],
+      "desc_min_mentions": 3,
+      "search_queries": [
+        "python",
+        "django",
+        "fastapi",
+        "python backend"
+      ]
+    },
+    "genai": {
+      "description": "Generative AI / LLM / agentic AI engineer or architect",
+      "title_any": [
+        "generative ai",
+        "\\bgen ?ai\\b",
+        "genai",
+        "\\bllms?\\b",
+        "agentic",
+        "ai agents?",
+        "agent engineer",
+        "applied ai",
+        "\\bai engineer",
+        "\\bai/ml",
+        "ml engineer",
+        "machine learning engineer",
+        "prompt engineer",
+        "\\brag\\b",
+        "\\bnlp\\b",
+        "ai architect",
+        "ai developer",
+        "ai software",
+        "forward deployed (ai|engineer)",
+        "ai platform",
+        "ai research engineer"
+      ],
+      "title_generic_any": [
+        "engineer",
+        "developer",
+        "architect",
+        "scientist",
+        "member of technical staff"
+      ],
+      "desc_any": [
+        "\\bllms?\\b",
+        "large language model",
+        "langchain",
+        "langgraph",
+        "\\brag\\b",
+        "generative ai",
+        "genai",
+        "agentic",
+        "embeddings",
+        "vector (database|store|search)",
+        "openai",
+        "anthropic",
+        "\\bmcp\\b"
+      ],
+      "desc_min_mentions": 4,
+      "search_queries": [
+        "generative ai",
+        "llm engineer",
+        "ai engineer",
+        "agentic ai",
+        "ai agents"
+      ]
+    },
+    "javascript": {
+      "description": "JavaScript / TypeScript / React / Node / frontend",
+      "title_any": [
+        "javascript",
+        "typescript",
+        "\\breact",
+        "\\bnode(\\.?js)?\\b",
+        "\\bnext\\.?js\\b",
+        "\\bvue",
+        "angular",
+        "front[- ]?end",
+        "\\bmern\\b"
+      ],
+      "title_generic_any": [
+        "software (engineer|developer)",
+        "full[- ]?stack",
+        "\\bdeveloper\\b",
+        "\\bengineer\\b"
+      ],
+      "desc_any": [
+        "javascript",
+        "typescript",
+        "\\breact\\b",
+        "\\bnode\\.?js\\b",
+        "\\bvue\\b",
+        "angular"
+      ],
+      "desc_min_mentions": 4,
+      "search_queries": [
+        "javascript",
+        "react",
+        "node.js",
+        "typescript",
+        "frontend"
+      ]
+    },
+    "java": {
+      "description": "Java / Spring / Kotlin backend",
+      "title_any": [
+        "\\bjava\\b",
+        "\\bspring\\b",
+        "kotlin",
+        "\\bjvm\\b"
+      ],
+      "title_generic_any": [
+        "backend",
+        "back-end",
+        "software (engineer|developer)",
+        "\\bdeveloper\\b",
+        "\\bengineer\\b"
+      ],
+      "desc_any": [
+        "\\bjava\\b",
+        "spring boot",
+        "kotlin"
+      ],
+      "desc_min_mentions": 3,
+      "search_queries": [
+        "java",
+        "spring boot"
+      ]
+    },
+    "go": {
+      "description": "Go (Golang)",
+      "title_any": [
+        "golang",
+        "\\bgo (developer|engineer|backend)",
+        "\\bgo\\b"
+      ],
+      "title_generic_any": [
+        "backend",
+        "software (engineer|developer)",
+        "\\bengineer\\b"
+      ],
+      "desc_any": [
+        "golang",
+        "\\bgo\\b"
+      ],
+      "desc_min_mentions": 5,
+      "search_queries": [
+        "golang"
+      ]
+    },
+    "dotnet": {
+      "description": ".NET / C#",
+      "title_any": [
+        "\\.net\\b",
+        "dotnet",
+        "c#",
+        "asp\\.net"
+      ],
+      "title_generic_any": [
+        "backend",
+        "software (engineer|developer)",
+        "\\bdeveloper\\b"
+      ],
+      "desc_any": [
+        "\\.net\\b",
+        "c#",
+        "asp\\.net"
+      ],
+      "desc_min_mentions": 3,
+      "search_queries": [
+        ".net",
+        "c#"
+      ]
+    },
+    "rust": {
+      "description": "Rust",
+      "title_any": [
+        "\\brust\\b"
+      ],
+      "title_generic_any": [
+        "backend",
+        "software (engineer|developer)",
+        "systems"
+      ],
+      "desc_any": [
+        "\\brust\\b"
+      ],
+      "desc_min_mentions": 4,
+      "search_queries": [
+        "rust"
+      ]
+    },
+    "ruby": {
+      "description": "Ruby / Rails",
+      "title_any": [
+        "\\bruby\\b",
+        "\\brails\\b"
+      ],
+      "title_generic_any": [
+        "backend",
+        "software (engineer|developer)",
+        "full[- ]?stack"
+      ],
+      "desc_any": [
+        "\\bruby\\b",
+        "\\brails\\b"
+      ],
+      "desc_min_mentions": 3,
+      "search_queries": [
+        "ruby on rails"
+      ]
+    },
+    "php": {
+      "description": "PHP / Laravel / WordPress",
+      "title_any": [
+        "\\bphp\\b",
+        "laravel",
+        "wordpress",
+        "drupal"
+      ],
+      "title_generic_any": [
+        "backend",
+        "software (engineer|developer)",
+        "full[- ]?stack",
+        "web developer"
+      ],
+      "desc_any": [
+        "\\bphp\\b",
+        "laravel"
+      ],
+      "desc_min_mentions": 3,
+      "search_queries": [
+        "php",
+        "laravel"
+      ]
+    },
+    "devops": {
+      "description": "DevOps / SRE / cloud / platform engineering",
+      "title_any": [
+        "devops",
+        "\\bsre\\b",
+        "site reliability",
+        "cloud engineer",
+        "platform engineer",
+        "infrastructure engineer",
+        "kubernetes",
+        "\\bmlops\\b"
+      ],
+      "title_generic_any": [],
+      "desc_any": [],
+      "search_queries": [
+        "devops",
+        "sre",
+        "cloud engineer"
+      ]
+    },
+    "data": {
+      "description": "Data engineering / data science / analytics",
+      "title_any": [
+        "data engineer",
+        "data scientist",
+        "analytics engineer",
+        "data platform",
+        "\\betl\\b",
+        "data analyst",
+        "machine learning"
+      ],
+      "title_generic_any": [],
+      "desc_any": [],
+      "search_queries": [
+        "data engineer",
+        "data scientist"
+      ]
+    },
+    "mobile": {
+      "description": "Android / iOS / Flutter / React Native",
+      "title_any": [
+        "android",
+        "\\bios\\b",
+        "flutter",
+        "react native",
+        "mobile (engineer|developer)",
+        "\\bswift\\b"
+      ],
+      "title_generic_any": [],
+      "desc_any": [],
+      "search_queries": [
+        "android",
+        "ios",
+        "flutter",
+        "react native"
+      ]
+    },
+    "qa": {
+      "description": "QA / SDET / test automation",
+      "title_any": [
+        "\\bqa\\b",
+        "quality (engineer|assurance)",
+        "\\bsdet\\b",
+        "test automation",
+        "automation engineer"
+      ],
+      "title_generic_any": [],
+      "desc_any": [],
+      "search_queries": [
+        "qa engineer",
+        "sdet",
+        "test automation"
+      ]
+    },
+    "all_tech": {
+      "description": "Every engineering/developer title, any stack (long list; use for browsing)",
+      "title_any": [
+        "engineer",
+        "developer",
+        "architect",
+        "programmer",
+        "\\bsde\\b",
+        "devops",
+        "\\bsre\\b",
+        "scientist",
+        "member of technical staff"
+      ],
+      "title_generic_any": [],
+      "desc_any": [],
+      "search_queries": [
+        "software engineer",
+        "developer",
+        "engineer"
+      ]
+    }
+  }
+}
